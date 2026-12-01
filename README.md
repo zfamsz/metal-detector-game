@@ -7,3 +7,9 @@ Game web (HTML/CSS/JS, tanpa install). Sapu detektor di lapangan, ikuti bip siny
 - Skor terbaik tersimpan di browser (localStorage)
 
 Main: https://zfamsz.github.io/metal-detector-game/
+
+## 💖 Donation
+
+Support its maker:
+
+- [Saweria](https://saweria.co/zfamsz)
